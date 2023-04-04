@@ -47,6 +47,7 @@ Knowing the answers is just one small part of the task.
 - [ ] Use markdown, github flavored markdown, or plain text for your documents.
 - [ ] Google "The neats" vs. "the fuzzys".
 - [ ] Come up with a list of what you need to buy and how much it will cost.
+- [ ] Look at https://github.com/matiassingers/awesome-readme, https://github.com/abhisheknaiidu/awesome-github-profile-readme. Build a real README for your repo. I’ll try to follow it and install and run everything.
 
 *** Jason
 - [ ] Read you guys’ doc.
