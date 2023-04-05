@@ -54,5 +54,9 @@ Knowing the answers is just one small part of the task.
 - [ ] Follow the links
 - [ ] See if I can find that system that was proving math theorems based on mathematicians’ tactics.
 - [ ] Draft some sheet of objectives
-- [ ] Do some rough understanding of what the major objects in the ontology of this space is
+- [-] Do some rough understanding of what the major objects in the ontology of this space is
+  - [ ] Consult enough resources to feel comfortable speaking about the technology
+  - [ ] Attention paper
+  - [ ] Reinforcement
+  - [ ] Write a summary ontology, ask for comparison
 - [ ] Learn semantic search stuff
