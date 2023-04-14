@@ -1,23 +1,23 @@
 * Work Notes and Action Items
 
-Meeting report action items go here, and meeting minutes should we find them necessary. 
+Meeting report action items go here, and meeting minutes should we find them necessary.
 
 
 ** <2023-03-29 Wed>
-*** Victor and Chris
+  *** Victor and Chris
   - [X] Try Wolfram Alpha +, see what that does
   - [X] Investigate the whole fine-tuning pipeline: What does it take
-    to start from nothing and have a specialized model that people
-    online can interact with.
-  - [ ] Keep fine tuning the prompt engineering
+	to start from nothing and have a specialized model that people
+	online can interact with.
+  - [X] Keep fine tuning the prompt engineering
   - [ ] "Everything but the money" minimal model.
 *** Jason
   - [-] Look at grant funding opps
 	- [-] ICUNJ
 	  Letter sent, no update yet.
-	- [-] SHU internal grant funding
+	- [X] SHU internal grant funding
 		I am in-elegible, but it’s a shame that the students are.
-	- [ ] Grants people @ SHU, see about.
+	- [X] Grants people @ SHU, see about.
   - [X] Course credit set up
 	  I now know what I’ll need to do to get myself into the Banner system w/a
   - [ ] Measurable objectives I can set for you all
@@ -50,9 +50,10 @@ Knowing the answers is just one small part of the task.
 - [ ] Look at https://github.com/matiassingers/awesome-readme, https://github.com/abhisheknaiidu/awesome-github-profile-readme. Build a real README for your repo. I’ll try to follow it and install and run everything.
 
 *** Jason
-- [ ] Read you guys’ doc.
-- [ ] Follow the links
-- [ ] See if I can find that system that was proving math theorems based on mathematicians’ tactics.
+- [X] Read you guys’ doc.
+- [X] Follow the links
+- [X] See if I can find that system that was proving math theorems based on mathematicians’ tactics.
+  https://archive.nytimes.com/www.nytimes.com/library/cyber/week/1210math.html
 - [ ] Draft some sheet of objectives
 - [-] Do some rough understanding of what the major objects in the ontology of this space is
   - [ ] Consult enough resources to feel comfortable speaking about the technology
@@ -60,3 +61,4 @@ Knowing the answers is just one small part of the task.
   - [ ] Reinforcement
   - [ ] Write a summary ontology, ask for comparison
 - [ ] Learn semantic search stuff
+
