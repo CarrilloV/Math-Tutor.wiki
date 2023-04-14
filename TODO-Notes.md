@@ -45,7 +45,6 @@ Knowing the answers is just one small part of the task.
 - [ ] Who else is using AI systems to do that kind of tutoring/coaching/motivating
 - [-] Continue reading about semantic search, let me know if this is/ends up being the route.
 - [ ] Use markdown, github flavored markdown, or plain text for your documents.
-- [ ] Google "The neats" vs. "the fuzzys".
 - [ ] Come up with a list of what you need to buy and how much it will cost.
 - [ ] Look at https://github.com/matiassingers/awesome-readme, https://github.com/abhisheknaiidu/awesome-github-profile-readme. Build a real README for your repo. I’ll try to follow it and install and run everything.
 
@@ -101,3 +100,4 @@ Add the prompt back in conversation. Prompt is big.
 *** Future
 
 - [ ] Study Mathaway, Symbolab
+- [ ] Google "The neats" vs. "the fuzzys".
