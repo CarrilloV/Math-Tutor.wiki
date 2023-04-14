@@ -41,9 +41,9 @@ Knowing the answers is just one small part of the task.
 *** Victor and Chris
 - [ ] Find out how people are adding training pre-trained models to tweak them. Search beyond fine tuning.
 - [ ] What has been the state of the art over the years in computer aided proofs, math systems (automath), math tutors etc. Math ed software.
-- [ ] What else besides knowing the answers and the steps does a good tutor do?
+- [-] What else besides knowing the answers and the steps does a good tutor do?
 - [ ] Who else is using AI systems to do that kind of tutoring/coaching/motivating
-- [ ] Continue reading about semantic search, let me know if this is/ends up being the route.
+- [-] Continue reading about semantic search, let me know if this is/ends up being the route.
 - [ ] Use markdown, github flavored markdown, or plain text for your documents.
 - [ ] Google "The neats" vs. "the fuzzys".
 - [ ] Come up with a list of what you need to buy and how much it will cost.
@@ -62,3 +62,42 @@ Knowing the answers is just one small part of the task.
   - [ ] Write a summary ontology, ask for comparison
 - [ ] Learn semantic search stuff
 
+* <2023-04-14 Fri>
+
+*** Victor & Chris
+
+IRB. Math Ed.
+Add the prompt back in conversation. Prompt is big.
+*** Project aims
+
+  - [ ] [[https://www.digitaltrends.com/computing/chatgpt-made-up-language-shogtongue-to-expand-memory/][Shogtongue]], [[https://old.reddit.com/r/ChatGPT/comments/12cvx9l/compression_prompts_in_chatgpt_and_how_to_use_them/][Reddit Thread]], [[https://www.piratewires.com/p/compression-prompts-gpt-hidden-dialects][Compression Prompts Link]]
+  - Interactivity in natural language
+  -	Check for student understanding before proceeding.
+  -	Assign additional practice exercises
+  - Be able to walk through solutions to existing exercises, and give new ones in replacement
+  - Stop and ask for a general explanation of some particular problem solving
+  -	Conversational-style explanation
+  - Explain in more detail specific aspects. "Student" asks for more detail.
+    - Can Wolfram go in more detail? Mizar?
+  -	CAT. Computer Adaptive Testing.
+
+*** Victor and Chris
+- [ ] Come up with a list of what you need to buy and how much it will cost.
+  - [ ]	Wolfram Alpha API?
+  - [ ] Aleks access?
+- [ ] What has been the state of the art over the years in computer aided proofs, math systems (automath), math tutors etc. Math ed software.
+- [ ] grep survey ed. literature on coach and training wrt ed, math education
+- [ ] Study, watch video "Attention in AI/ML learning" (https://www.youtube.com/watch?v=OyFJWRnt_AY)
+- [ ] AgentGPT / AutoGPT work, what they can do.
+- [ ] Spec out (MathTutor \ Math) ∩ Coach
+- [ ] How to implement a DB, vector DB semantic DB
+
+*** Jason
+- [ ] How to implement a DB, vector DB semantic DB
+- [ ] Study, watch video "Attention in AI/ML learning" (https://www.youtube.com/watch?v=OyFJWRnt_AY)
+- [ ] Spec out (MathTutor \ Math) ∩ Coach
+- [ ] SOTA for automated math systems
+
+*** Future
+
+- [ ] Study Mathaway, Symbolab
