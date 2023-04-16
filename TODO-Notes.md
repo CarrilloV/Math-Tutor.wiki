@@ -79,6 +79,9 @@ Add the prompt back in conversation. Prompt is big.
   - Explain in more detail specific aspects. "Student" asks for more detail.
     - Can Wolfram go in more detail? Mizar?
   -	CAT. Computer Adaptive Testing.
+  - Motivation
+  - Real-world explanations as to why it matters that can be of interest to the particular student.
+  -	the capacity to search out best-in-breed existing resources in existing media,
 
 *** Victor and Chris
 - [ ] Come up with a list of what you need to buy and how much it will cost.
