@@ -92,15 +92,42 @@ Add the prompt back in conversation. Prompt is big.
 - [ ] Study, watch video "Attention in AI/ML learning" (https://www.youtube.com/watch?v=OyFJWRnt_AY)
 - [ ] AgentGPT / AutoGPT work, what they can do.
 - [ ] Spec out (MathTutor \ Math) ∩ Coach
-- [ ] How to implement a DB, vector DB semantic DB
+- [~] How to implement a DB, vector DB semantic DB
 
 *** Jason
-- [ ] How to implement a DB, vector DB semantic DB
-- [ ] Study, watch video "Attention in AI/ML learning" (https://www.youtube.com/watch?v=OyFJWRnt_AY)
+- [~] How to implement a DB, vector DB semantic DB
+- [X] Study, watch video "Attention in AI/ML learning" (https://www.youtube.com/watch?v=OyFJWRnt_AY)
 - [ ] Spec out (MathTutor \ Math) ∩ Coach
 - [ ] SOTA for automated math systems
+
 
 *** Future
 
 - [ ] Study Mathaway, Symbolab
 - [ ] Google "The neats" vs. "the fuzzys".
+
+
+* <2023-04-25 Tue>
+
+*** Victor and Chris
+- [~] Come up with a list of what you need to buy and how much it will cost. Send it to me as a budget in an email
+  - [X]	Wolfram Alpha API?
+	NO
+   - [ ] Aleks access?
+   - [X] OpenAI API access $$$
+	 Yes
+   - [X] ChatGPT Pro, 1year, Chris
+	 Yes
+  -	What else do you need?
+  - [ ] Can you use Azure to hold math data set, and crunch? Will Azure $$ do what we need?
+- [ ] What has been the state of the art over the years in computer aided proofs, math systems (automath), math tutors etc. Math ed software.
+- [ ] Survey ed. literature on coach and training wrt ed, math education
+- [~] agentgpt / AutoGPT work, what they can do.
+- [ ] Spec out (MathTutor \ Math) ∩ Coach
+
+*** Jason
+
+- [X] How to implement a DB, vector DB semantic DB
+- [ ] Spec out (MathTutor \ Math) ∩ Coach
+- [ ] Job descriptions and $$ logistics starting summer
+- [ ] Try Victor & Chris’s README, install, notes.
