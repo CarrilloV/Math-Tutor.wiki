@@ -112,7 +112,7 @@ Add the prompt back in conversation. Prompt is big.
 *** Victor and Chris
 - [~] Come up with a list of what you need to buy and how much it will cost. Send it to me as a budget in an email
   - [X]	Wolfram Alpha API?
-	NO
+	NO - symbolab and api keys can look up, but keeping the 
    - [ ] Aleks access?
    - [X] OpenAI API access $$$
 	 Yes
@@ -128,6 +128,20 @@ Add the prompt back in conversation. Prompt is big.
 *** Jason
 
 - [X] How to implement a DB, vector DB semantic DB
-- [ ] Spec out (MathTutor \ Math) ∩ Coach
-- [ ] Job descriptions and $$ logistics starting summer
-- [ ] Try Victor & Chris’s README, install, notes.
+- [X] Job descriptions and $$ logistics starting summer
+- [X] Try Victor & Chris’s README, install, notes.
+- [~] Spec out (MathTutor \ Math) ∩ Coach Frame a chatbot around
+existing math solving systems, perhaps wrappable-around many existing
+math systems. Chatbot-tool to augment m(any) existing math tool
+learning systems, helping students percieve more relevance and
+inherent motivation for these problems based upon their interests and
+stated life goals.
+
+--- DB filtering/compressing old conversations (maybe)
+--- how to motivate? 
+--- why tt text? What other modes? voice? written writing on tablet?
+--- what information you need to know, keep in order to do "real-world applications include" kinda motivation
+--- adjusting based on the model’s perception of the student’s ability. 
+***
+
+
