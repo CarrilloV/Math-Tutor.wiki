@@ -142,6 +142,11 @@ stated life goals.
 --- why tt text? What other modes? voice? written writing on tablet?
 --- what information you need to know, keep in order to do "real-world applications include" kinda motivation
 --- adjusting based on the model’s perception of the student’s ability. 
+
 ***
+
+Go over the conversation history thing. 
+
+
 
 
