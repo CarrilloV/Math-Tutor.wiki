@@ -143,10 +143,34 @@ stated life goals.
 --- what information you need to know, keep in order to do "real-world applications include" kinda motivation
 --- adjusting based on the model’s perception of the student’s ability. 
 
-***
-
-Go over the conversation history thing. 
+* <2023-05-23 Tue>
 
 
 
+*** Jason
 
+- [X] Go over the conversation history thing.
+
+
+<2023-05-30 Tue>
+
+Meeting for the week of 5/30. What we’re planning to do next
+
+* Victor
+- [ ] Respond to my emails and pings.
+  - [ ] Be out and get family stuff taken care of.
+
+* Chris
+- [ ] Try to finish the LaTeX file.
+- [ ] Implementing a new page on the front-end side that ask for fill in info
+  - [ ] Maybe the option to go back and edit or change that information.
+  - [ ]	Could just do this through JS
+  - [ ] Send me what JBH needs to do LaTeX + bib file
+  - [ ] Hunt beyond the survey papers, and see if you can get down into research on motivation in chatbots, or chatbots for motaviton or motivation in mathematics chatbot or "real world usages."
+    - [ ] Survey we read together suggests holes w/motivation, and real-world application chatbot stuff seemed absent.
+  -
+* Jason
+- [ ] Follow up w/HR re: Victor Chris payroll options?
+- [ ] Touch base w/Victor---find out if/what’s up?
+- [ ] Build a bibliography file that everyone can add and access to.
+- [ ] Dig into 2 papers this week 1. on focus on motivation 2. If not sent alt by saturday, pick another.
