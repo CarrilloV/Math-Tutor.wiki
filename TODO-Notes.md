@@ -174,3 +174,4 @@ Meeting for the week of 5/30. What we’re planning to do next
 - [ ] Touch base w/Victor---find out if/what’s up?
 - [ ] Build a bibliography file that everyone can add and access to.
 - [ ] Dig into 2 papers this week 1. on focus on motivation 2. If not sent alt by saturday, pick another.
+- [ ] Develop a "get to the finish line" "from now til the end" battle plan for the summer and distribute
