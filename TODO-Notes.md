@@ -170,8 +170,34 @@ Meeting for the week of 5/30. What we’re planning to do next
     - [ ] Survey we read together suggests holes w/motivation, and real-world application chatbot stuff seemed absent.
   -
 * Jason
-- [ ] Follow up w/HR re: Victor Chris payroll options?
-- [ ] Touch base w/Victor---find out if/what’s up?
-- [ ] Build a bibliography file that everyone can add and access to.
-- [ ] Dig into 2 papers this week 1. on focus on motivation 2. If not sent alt by saturday, pick another.
+- [~] Follow up w/HR re: Victor Chris payroll options?
+- [X] Touch base w/Victor---find out if/what’s up?
+- [X] Build a bibliography file that everyone can add and access to.
+- [~] Dig into 2 papers this week 1. on focus on motivation 2. If not sent alt by saturday, pick another.
 - [ ] Develop a "get to the finish line" "from now til the end" battle plan for the summer and distribute
+
+* <2023-05-23 Tue>
+
+
+
+* Jason
+- [ ] Fix payroll. W/Debbie
+- [ ] Read motivation papers
+- [ ] Fix hard-coded path and push
+- [ ] Develop a "get to the finish line" "from now til the end** battle plan for the summer and distribute
+
+** <2023-06-13 Tue>
+
+* Status: Deliverable Deadline Product.
+
+Overall goal: LLM/ChatGPT-interactive/adjacent motivational-assistive "math tutor minus the math"
+
+** Technical Deliverable: Custom /locally-launched/, /locally stored/ GPT4-plugin to install alongside, say Wolfram Alpha.
+
+- Record personal information about a user: e.g. interests, career
+  goals, favorite kinds of problems so far.
+
+
+- Facebook access? Some other kinds of detail access?
+
+-
